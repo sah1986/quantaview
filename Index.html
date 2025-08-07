@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quantaview | Market Research Experts</title>
+  <style>
+    :root {
+      --primary: #4b2e83;
+      --secondary: #ff9800;
+      --bg-light: #f9f9f9;
+      --text-dark: #222;
+      --text-light: #fff;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+    }
+
+    nav {
+      background: var(--primary);
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: var(--text-light);
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+        url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+      color: var(--text-light);
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3.2em;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.3em;
+      margin-top: 10px;
+      color: #ffe082;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 40px;
+    }
+
+    .services, .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .services div, .stats div {
+      flex: 1 1 300px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .services div:hover, .stats div:hover {
+      transform: translateY(-5px);
+    }
+
+    .services img, .stats img {
+      width: 70px;
+      margin-bottom: 15px;
+    }
+
+    .stats strong {
+      font-size: 2em;
+      color: var(--secondary);
+    }
+
+    .contact p {
+      text-align: center;
+      font-size: 1.1em;
+      line-height: 2em;
+    }
+
+    footer {
+      background: var(--primary);
+      color: var(--text-light);
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    /* Login Section */
+    #login form {
+      background: #f4f4f4;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    #login label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    #login input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    #login button {
+      width: 100%;
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    #login button:hover {
+      background-color: #372163;
+    }
+
+    #login p {
+      text-align: center;
+    }
+
+    #login a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+
+    #login a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#insights">Insights</a>
+    <a href="#contact">Contact</a>
+    <a href="#login">Login</a>
+  </nav>
+
+  <header>
+    <h1>Quantaview</h1>
+    <p>Empowering smarter decisions with market intelligence</p>
+  </header>
+
+  <section id="about">
+    <h2>About Quantaview</h2>
+    <p style="text-align: center; max-width: 800px; margin: auto;">
+      Quantaview is a leading market research firm that delivers accurate, real-time, and actionable insights. 
+      Our mission is to enable smarter business decisions through powerful data and consumer analytics.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/3043/3043959.png" alt="Panel Icon" />
+        <h3>Online & Consumer Panels</h3>
+        <p>Access verified B2B and B2C audiences worldwide to gather real user insights at scale.</p>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/4267/4267470.png" alt="Survey Icon" />
+        <h3>Survey Design & Data Processing</h3>
+        <p>Design, deploy and analyze high-quality surveys built around your exact research goals.</p>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/483/483947.png" alt="Analytics Icon" />
+        <h3>Reporting & Analytics</h3>
+        <p>We turn complex data into powerful stories with interactive dashboards and reports.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <h2>Quick Facts</h2>
+    <div class="stats">
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" alt="Global Icon" />
+        <strong>1M+</strong><br>Global Panelists
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt="Map Icon" />
+        <strong>50+</strong><br>Markets Covered
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/1256/1256650.png" alt="Check Icon" />
+        <strong>500+</strong><br>Projects Delivered
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@quantaview.com</p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+    <p>Address: Delhi, India</p>
+  </section>
+
+  <section id="login">
+    <h2>Login or Sign Up</h2>
+    <form>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button type="submit">Login</button>
+
+      <p>Don't have an account? <a href="#">Sign Up</a></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Quantaview. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
